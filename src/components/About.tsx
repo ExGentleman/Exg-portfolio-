@@ -39,7 +39,7 @@ export function About() {
 
             <div className="space-y-6 text-muted-foreground leading-relaxed">
               <p>
-                <span className="text-foreground font-bold">ExGentleman Technologies</span> is a Zimbabwean startup IT firm founded by <span className="text-foreground font-bold">Sir Lawrence Hororo</span>. As a current Software Engineering student at <span className="text-foreground font-medium underline decoration-accent/30">Bindura University</span>, I aim to provide high-impact technical solutions tailored for the local and international markets.
+                <span className="text-foreground font-bold">ExGentleman Tech</span> is a Zimbabwean startup IT firm founded by <span className="text-foreground font-bold">Mister Lawrence Hororo</span>. As a current Software Engineering student at <span className="text-foreground font-medium underline decoration-accent/30">Bindura University</span>, I aim to provide high-impact technical solutions tailored for the local and international markets.
               </p>
               <p>
                 Our journey is fueled by the academic excellence of Zimbabwe's leading institutions and a drive to solve real-world problems. We specialize in transforming complex requirements into elegant code and creative designs, ensuring that every project reflects the talent emerging from the heart of Southern Africa.

@@ -37,7 +37,7 @@ export function Navigation() {
             <Code2 className="text-white w-6 h-6" />
           </div>
           <span className="font-headline font-bold text-xl tracking-tight">
-            ExGentleman<span className="text-accent">Technologies</span>
+            ExGentleman<span className="text-accent">Tech</span>
           </span>
         </Link>
 
@@ -53,7 +53,7 @@ export function Navigation() {
             </Link>
           ))}
           <a
-            href="/resume.pdf"
+            href=""
             className="px-4 py-2 rounded-md bg-primary text-white text-sm font-medium hover:bg-primary/90 transition-all shadow-md active:scale-95"
           >
             Resume

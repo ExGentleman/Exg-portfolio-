@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'ExGentleman Technologies',
-  description: 'Expert IT solutions in Web, Mobile, Database Management, and Creative Graphics Design.',
+  title: 'ExGentleman Tech',
+  description: 'Expert IT solutions in Web, Mobile Apps, Database Management, and Creative Graphics Design.',
 };
 
 export default function RootLayout({

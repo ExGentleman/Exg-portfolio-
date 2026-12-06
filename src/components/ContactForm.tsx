@@ -26,7 +26,7 @@ export function ContactForm() {
 
             <div className="space-y-8">
               <a 
-                href="mailto:exgentlemantechnologies@gmail.com" 
+                href="mailto:exgentlemantech@gmail.com" 
                 className="flex items-center gap-4 group/contact-item transition-all max-w-fit"
               >
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover/contact-item:bg-primary group-hover/contact-item:text-white transition-all">

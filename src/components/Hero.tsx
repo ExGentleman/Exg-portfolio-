@@ -1,4 +1,5 @@
 
+
 "use client";
 
 import { ArrowRight, Terminal, Mail } from "lucide-react";
@@ -13,7 +14,7 @@ export function Hero() {
       
       <div className="max-w-5xl mx-auto px-6 text-center z-10">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/50 border border-white/5 text-accent text-sm font-medium mb-6 animate-fade-in-up opacity-0">
-          <Terminal size={14} />
+          <Terminal size={21} />
           <span>Crafting Digital & Creative Excellence</span>
         </div>
         
@@ -38,7 +39,7 @@ export function Hero() {
             href="#contact"
             className="w-full sm:w-auto px-8 py-4 rounded-xl glass-morphism text-foreground font-semibold hover:bg-white/5 transition-all flex items-center justify-center gap-2"
           >
-            <Mail size={18} className="text-accent" />
+            <Mail size={25} className="text-accent" />
             Contact Me
           </Link>
         </div>

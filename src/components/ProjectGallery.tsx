@@ -10,22 +10,22 @@ import { cn } from "@/lib/utils";
 
 const PROJECTS = [
   {
-    title: "EcoTrack Mobile",
-    description: "A comprehensive sustainability tracking app built for cross-platform utility. Features real-time footprint calculation and social gamification.",
+    title: "ZimRides - Car Rental App",
+    description: "A reliable car rental app built for cross-platform utility. Features listings and bookings of daily drivers and luxurious vehicles.",
     image: PlaceHolderImages.find(img => img.id === 'project-1')?.imageUrl,
-    tags: ["Java", "Android SDK", "Firebase"],
+    tags: ["Java", "Android SDK", "Supabase"],
     live: "#",
     github: "#",
-    category: "Mobile"
+    category: "Mobile App"
   },
   {
-    title: "ExGentleman Technologies CMS",
+    title: "Homemate Interprises Website",
     description: "Enterprise-grade content management system with a focus on SEO and performance. Built with security and scalability as core pillars.",
     image: PlaceHolderImages.find(img => img.id === 'project-2')?.imageUrl,
     tags: ["React", "MySQL", "Tailwind"],
-    live: "#",
+    live: "Homemate-template.vercel.app",
     github: "#",
-    category: "Web"
+    category: "web"
   },
   {
     title: "Zenith Brand Identity",
@@ -61,11 +61,11 @@ const PROJECTS = [
     tags: ["React Native", "Python", "HealthKit"],
     live: "#",
     github: "#",
-    category: "Mobile"
+    category: "Mobile App"
   }
 ];
 
-const CATEGORIES = ["All", "Web", "Mobile", "Graphics", "Database"];
+const CATEGORIES = ["All", "Web", "Mobile App", "Graphics", "Database"];
 
 export function ProjectGallery() {
   const [activeFilter, setActiveFilter] = useState("All");
