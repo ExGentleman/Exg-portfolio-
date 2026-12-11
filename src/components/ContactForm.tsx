@@ -8,10 +8,44 @@ import { Textarea } from "@/components/ui/textarea";
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [isSending, setIsSending] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
+    const form = e.currentTarget;
+    setIsSending(true);
+    setSubmitError(null);
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const result: unknown = await response.json();
+      const errorMessage =
+        typeof result === "object" &&
+        result !== null &&
+        "error" in result &&
+        typeof result.error === "string"
+          ? result.error
+          : "Unable to send your message. Please try again.";
+
+      if (!response.ok) {
+        throw new Error(errorMessage);
+      }
+
+      setSubmitted(true);
+    } catch (error) {
+      setSubmitError(
+        error instanceof Error && error.name === "Error"
+          ? error.message
+          : "Unable to send your message. Please try again.",
+      );
+    } finally {
+      setIsSending(false);
+    }
   };
 
   return (
@@ -80,26 +114,39 @@ export function ContactForm() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="absolute -left-[10000px]" aria-hidden="true">
+                  <label htmlFor="contact-website">Leave this field empty</label>
+                  <Input
+                    id="contact-website"
+                    name="website"
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
+                  />
+                </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-2">
-                    <label className="text-sm font-medium pl-1">Full Name</label>
-                    <Input placeholder="ExGentleman Tech" required className="bg-background/50 border-white/10" />
+                    <label htmlFor="contact-name" className="text-sm font-medium pl-1">Full Name</label>
+                    <Input id="contact-name" name="name" placeholder="ExGentleman Tech" maxLength={120} required className="bg-background/50 border-white/10" />
                   </div>
                   <div className="space-y-2">
-                    <label className="text-sm font-medium pl-1">Email Address</label>
-                    <Input type="email" placeholder="exgentleman@tech.com" required className="bg-background/50 border-white/10" />
+                    <label htmlFor="contact-email" className="text-sm font-medium pl-1">Email Address</label>
+                    <Input id="contact-email" name="email" type="email" placeholder="exgentleman@tech.com" maxLength={254} required className="bg-background/50 border-white/10" />
                   </div>
                 </div>
                 <div className="space-y-2">
-                  <label className="text-sm font-medium pl-1">Subject</label>
-                  <Input placeholder="Project Inquiry" className="bg-background/50 border-white/10" />
+                  <label htmlFor="contact-subject" className="text-sm font-medium pl-1">Subject</label>
+                  <Input id="contact-subject" name="subject" placeholder="Project Inquiry" maxLength={160} className="bg-background/50 border-white/10" />
                 </div>
                 <div className="space-y-2">
-                  <label className="text-sm font-medium pl-1">Message</label>
-                  <Textarea placeholder="Tell me about your project..." className="min-h-[150px] bg-background/50 border-white/10" required />
+                  <label htmlFor="contact-message" className="text-sm font-medium pl-1">Message</label>
+                  <Textarea id="contact-message" name="message" placeholder="Tell me about your project..." maxLength={5000} className="min-h-[150px] bg-background/50 border-white/10" required />
                 </div>
-                <Button type="submit" className="w-full h-12 bg-primary text-white font-bold text-lg hover:bg-primary/90 hover:scale-[1.02] transition-all group">
-                  Send Message
+                {submitError && (
+                  <p role="alert" className="text-sm text-red-500">{submitError}</p>
+                )}
+                <Button type="submit" disabled={isSending} className="w-full h-12 bg-primary text-white font-bold text-lg hover:bg-primary/90 hover:scale-[1.02] transition-all group disabled:cursor-not-allowed disabled:opacity-60">
+                  {isSending ? "Sending..." : "Send Message"}
                   <Send className="ml-2 w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </Button>
               </form>
