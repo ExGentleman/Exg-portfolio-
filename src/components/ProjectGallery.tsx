@@ -15,7 +15,7 @@ const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-1')?.imageUrl,
     tags: ["Java", "Android SDK", "Supabase"],
     live: "#",
-    github: "https://github.com/ExGentleman",
+    github: "#",
     category: "Mobile App"
   },
   {
@@ -23,7 +23,7 @@ const PROJECTS = [
     description: "Enterprise-grade content management system with a focus on SEO and performance. Built with security and scalability as core pillars.",
     image: PlaceHolderImages.find(img => img.id === 'project-2')?.imageUrl,
     tags: ["React", "MySQL", "Tailwind"],
-    live: "https://homemateinterprises.co.zw",
+    live: "Homemate-template.vercel.app",
     github: "https://github.com/ExGentleman",
     category: "web"
   },
@@ -121,26 +121,8 @@ export function ProjectGallery() {
                   )}
                   <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
                     <div className="flex gap-3">
-                      {project.live !== "#" && (
-                        <a
-                          href={project.live}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`Visit ${project.title}`}
-                          className="p-2 rounded-full bg-primary text-white hover:scale-110 transition-transform"
-                        >
-                          <ExternalLink size={20} />
-                        </a>
-                      )}
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`Visit GitHub profile for ${project.title}`}
-                        className="p-2 rounded-full bg-secondary text-white hover:scale-110 transition-transform"
-                      >
-                        <Github size={20} />
-                      </a>
+                      <a href={project.live} className="p-2 rounded-full bg-primary text-white hover:scale-110 transition-transform"><ExternalLink size={20} /></a>
+                      <a href={project.github} className="p-2 rounded-full bg-secondary text-white hover:scale-110 transition-transform"><Github size={20} /></a>
                     </div>
                   </div>
                 </div>

@@ -2,11 +2,8 @@
 "use client";
 
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function About() {
-  const profilePlaceholder = PlaceHolderImages.find((img) => img.id === "profile-pic");
-
   return (
     <section id="about" className="py-24 relative overflow-hidden" aria-labelledby="about-heading">
       <div className="max-w-7xl mx-auto px-6">
@@ -14,19 +11,12 @@ export function About() {
           <div className="relative order-2 lg:order-1">
              <div className="absolute -top-4 -left-4 w-full h-full border-2 border-accent rounded-3xl" />
              <div className="relative aspect-square rounded-3xl overflow-hidden shadow-2xl bg-secondary/20">
-                {profilePlaceholder ? (
-                  <Image
-                    src={profilePlaceholder.imageUrl}
-                    alt={profilePlaceholder.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={profilePlaceholder.imageHint}
-                  />
-                ) : (
-                  <div className="absolute inset-0 flex items-center justify-center text-5xl font-bold text-primary/40" aria-label="ExGentleman profile">
-                    EH
-                  </div>
-                )}
+                <Image
+                  src="/images/developer.jpg"
+                  alt="ExGentleman wearing a bucket hat and white shirt"
+                  fill
+                  className="object-cover"
+                />
              </div>
              <div className="absolute -bottom-8 -right-8 p-6 glass-morphism rounded-2xl hidden md:block max-w-[200px]">
                 <p className="text-xs font-medium text-accent uppercase tracking-widest mb-2">Philosophy</p>
