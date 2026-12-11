@@ -23,7 +23,7 @@ const PROJECTS = [
     description: "Enterprise-grade content management system with a focus on SEO and performance. Built with security and scalability as core pillars.",
     image: PlaceHolderImages.find(img => img.id === 'project-2')?.imageUrl,
     tags: ["React", "MySQL", "Tailwind"],
-    live: "https://Homemate-template.vercel.app",
+    live: "https://homemateinterprises.co.zw",
     github: "https://github.com/ExGentleman",
     category: "web"
   },
