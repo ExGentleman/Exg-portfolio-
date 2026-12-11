@@ -24,7 +24,7 @@ const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-2')?.imageUrl,
     tags: ["React", "MySQL", "Tailwind"],
     live: "Homemate-template.vercel.app",
-    github: "#",
+    github: "https://github.com/ExGentleman",
     category: "web"
   },
   {
@@ -33,7 +33,7 @@ const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-4')?.imageUrl,
     tags: ["Adobe Suite", "Branding", "Print Design"],
     live: "#",
-    github: "#",
+    github: "https://github.com/ExGentleman",
     category: "Graphics"
   },
   {
@@ -42,7 +42,7 @@ const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-3')?.imageUrl,
     tags: ["Python", "Pandas", "Node.js"],
     live: "#",
-    github: "#",
+    github: "https://github.com/ExGentleman",
     category: "Database"
   },
   {
@@ -51,7 +51,7 @@ const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-5')?.imageUrl,
     tags: ["InDesign", "Print", "Typography"],
     live: "#",
-    github: "#",
+    github: "https://github.com/ExGentleman",
     category: "Graphics"
   },
   {
@@ -60,7 +60,7 @@ const PROJECTS = [
     image: PlaceHolderImages.find(img => img.id === 'project-6')?.imageUrl,
     tags: ["React Native", "Python", "HealthKit"],
     live: "#",
-    github: "#",
+    github: "https://github.com/ExGentleman",
     category: "Mobile App"
   }
 ];
