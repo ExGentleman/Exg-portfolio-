@@ -4,6 +4,7 @@
 
 import { ArrowRight, Terminal, Mail } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 export function Hero() {
   return (
@@ -13,6 +14,16 @@ export function Hero() {
       <div className="absolute bottom-1/4 -right-20 w-72 h-72 bg-accent/20 rounded-full blur-[120px] pointer-events-none" />
       
       <div className="max-w-5xl mx-auto px-6 text-center z-10">
+        <div className="relative mx-auto mb-6 h-44 w-36 overflow-hidden rounded-2xl border border-white/10 shadow-2xl shadow-primary/20 md:h-52 md:w-40">
+          <Image
+            src="/images/developer.jpg"
+            alt="Developer portrait"
+            fill
+            priority
+            sizes="(min-width: 768px) 160px, 144px"
+            className="object-cover"
+          />
+        </div>
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/50 border border-white/5 text-accent text-sm font-medium mb-6 animate-fade-in-up opacity-0">
           <Terminal size={21} />
           <span>Crafting Digital & Creative Excellence</span>
