@@ -14,8 +14,8 @@
     },
     {
       "id": "project-2",
-      "description": "Web Designing project showcase",
-      "imageUrl": "https://picsum.photos/seed/project2/800/600",
+      "description": "Homemate Interprises Website",
+      "imageUrl": "public/images/homemate.jpg",
       "imageHint": "website design"
     },
     {
