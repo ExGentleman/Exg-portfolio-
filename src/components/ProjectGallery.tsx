@@ -23,7 +23,7 @@ const PROJECTS = [
     description: "Enterprise-grade content management system with a focus on SEO and performance. Built with security and scalability as core pillars.",
     image: "/images/homemate.jpg",
     tags: ["React", "MySQL", "Tailwind"],
-    live: "https://homemate-template.vercel.app",
+    live: "https://homemateinterprises.co.zw",
     github: "https://github.com/ExGentleman",
     category: "Web"
   },
