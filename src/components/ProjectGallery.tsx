@@ -21,11 +21,11 @@ const PROJECTS = [
   {
     title: "Homemate Interprises Website",
     description: "Enterprise-grade content management system with a focus on SEO and performance. Built with security and scalability as core pillars.",
-    image: "public/images/homemate.jpg",
+    image: "/images/homemate.jpg",
     tags: ["React", "MySQL", "Tailwind"],
     live: "https://homemate-template.vercel.app",
     github: "https://github.com/ExGentleman",
-    category: "web"
+    category: "Web"
   },
   {
     title: "Zenith Brand Identity",
