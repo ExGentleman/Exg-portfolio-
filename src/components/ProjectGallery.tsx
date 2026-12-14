@@ -121,8 +121,8 @@ export function ProjectGallery() {
                   )}
                   <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
                     <div className="flex gap-3">
-                      <a href={project.live} className="p-2 rounded-full bg-primary text-white hover:scale-110 transition-transform"><ExternalLink size={20} /></a>
-                      <a href={project.github} className="p-2 rounded-full bg-secondary text-white hover:scale-110 transition-transform"><Github size={20} /></a>
+                      <a href={project.live} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full bg-primary text-white hover:scale-110 transition-transform"><ExternalLink size={20} /></a>
+                      <a href={project.github} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full bg-secondary text-white hover:scale-110 transition-transform"><Github size={20} /></a>
                     </div>
                   </div>
                 </div>
